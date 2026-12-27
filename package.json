@@ -77,7 +77,7 @@
     "@aws-sdk/client-dynamodb": "^3.1156.0",
     "@aws-sdk/client-resource-groups-tagging-api": "^3.1156.0",
     "@aws-sdk/client-sts": "^3.1156.0",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
